@@ -1,0 +1,17 @@
+name: "Hello World Workflow"
+
+# Controls when the action will run. Triggers the workflow when push the code to master or production branch 
+
+on:
+  push:
+    branches:
+      - master
+      - production
+
+
+jobs:
+  Hello_world:
+    runs-on: ubuntu-latest
+    steps: 
+      - name: "Print Hello World"
+        run: echo "Hello world"  
